@@ -1,0 +1,5 @@
+* Look into if vectors should be used for comparing neighbours in collaborative filtering (Not yet started)
+* Connect the coldStartSurvey part 2 with the table PersonalRating (Ongoing)
+* Create the tables in scheme in the DB (Not started yet)
+* Profile settings (Ongoing)
+* Create error checks and fallback scenerios for all files in IndividualAlgorithm (Not started yet) 
